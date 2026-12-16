@@ -259,6 +259,14 @@ MapTiler
 
    .. automethod:: __init__
 
+Mollusk
+-------
+
+.. autoclass:: geopy.geocoders.Mollusk
+   :members:
+
+   .. automethod:: __init__
+
 OpenCage
 --------
 
